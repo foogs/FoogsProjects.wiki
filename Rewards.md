@@ -6,6 +6,7 @@ Im played Minecraft before SE. At some day i seen at vote site they have api!
 * Get reward to players when they voting for server. 
 * Give reward for playtime, players just be in server and get rewards.
 * Give rewards for destroy NPC blocks.
+* Direct money add to player’s wallets from gui.
 ## Details
 Plugin use https://space-engineers.com/ for voting.
 For other uses some reflection.

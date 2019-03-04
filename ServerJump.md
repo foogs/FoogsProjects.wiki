@@ -28,4 +28,5 @@ But if u need sync...
 ## Gate configs
 //TODO
 ## FAQ
-//TODO
+1. Did ServerLink can transfer PCU limits?
+No. Im cant find a correct way to do this.

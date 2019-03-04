@@ -33,5 +33,8 @@ No. Im cant find a correct way to do this.
 ## Pics
 Faction info in DB:
 ![](https://media.discordapp.net/attachments/460794164993589248/552240932934909987/2019-03-05_00-29-44.png)
-User info in DB:
+User info in DB(some columns is for my site):
 ![](https://media.discordapp.net/attachments/460794164993589248/552241556933967887/2019-03-05_00-32-14.png)
+Plugin interface:
+![](https://media.discordapp.net/attachments/460794164993589248/552242173119299607/2019-03-05_00-34-47.png)
+![](https://media.discordapp.net/attachments/460794164993589248/552242433656881152/2019-03-05_00-35-44.png)

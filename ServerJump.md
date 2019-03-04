@@ -31,4 +31,7 @@ But if u need sync...
 1. Did ServerLink can transfer PCU limits?
 No. Im cant find a correct way to do this.
 ## Pics
-![faction info in DB](https://media.discordapp.net/attachments/460794164993589248/552240932934909987/2019-03-05_00-29-44.png)
+Faction info in DB:
+![](https://media.discordapp.net/attachments/460794164993589248/552240932934909987/2019-03-05_00-29-44.png)
+User info in DB:
+![](https://media.discordapp.net/attachments/460794164993589248/552241556933967887/2019-03-05_00-32-14.png)

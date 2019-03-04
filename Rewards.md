@@ -13,8 +13,10 @@ Can use a Frontier Economy
 ## Cost
 Basic version is free, npc rewards and play time 20euro.
 ## Install 
+Register at https://space-engineers.com/ and get APIKEY.
 After first start, u need config your plugin and restart server.
 ## FAQ
 //TODO
 ## Pics
-
+![imgherelol](http://gnr-se.corvusnet.ru/img/reward_picc1.png "Main pic")
+![imgherelol](http://gnr-se.corvusnet.ru/img/reward_picc2.png "Settings pic")

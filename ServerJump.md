@@ -15,7 +15,7 @@ Grids also transfer through DB, and can be saved.
 Sync not instant or reliability, sync is a pretty crazy thing. But it works in 99% cases.
 Sync "delay" is about (UrPingToDB*2)+500ms.If players playing on separate servers modify their factions, they not receive updated info until they reconnect(this this need patch or something).
 ## Jump process
-Player must build a warp drive(from my mod), then arrive to the Jump Gate(like in mass effect),then get charge and press a button in block interface.If other ppl seated in cockpits/seats they jump too. Combi grids with rotors, pistons jump too if maingrid bounding sphere a bigger than protruding parts. Players just disconect and insta connect to server ip what u cfg in gate.
+Player must build a warp drive(from my mod), then arrive to the Jump Gate(like in mass effect),then get charge and press a button in block interface.If other ppl seated in cockpits/seats they jump too. Players just disconect and insta connect to server ip what u cfg in gate.
 ## Cost
 45 euro once, and 15 euro mouthy for fixing bugs and continue developing.
 ## Install 

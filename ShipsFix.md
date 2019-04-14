@@ -10,8 +10,8 @@ Working in limited range. Rotors and other connections wont explode.
 ## Cost
 10 euro once.
 ## Commands
-*Main command: !fixgrid  shipname true/false
-*Admin mass fix command:  !mass_fixgrid 1000 true/false
+* Main command: !fixgrid  shipname true/false
+* Admin mass fix command:  !mass_fixgrid 1000 true/false
 ## Install 
 Drop zip to folder.
 

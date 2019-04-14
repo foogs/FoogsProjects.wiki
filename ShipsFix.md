@@ -5,7 +5,7 @@ My players explode my PM. *we cant interact with grid/they invisible/fly to the 
 ## Features
 * Cut-paste grids.
 ## Details
-Plugin not just cut-paste, they try find free place around grid.
+Plugin not just cut-paste, they try find free place around grid.And check for enemy players.
 Working in limited range. Rotors and other connections wont explode.
 ## Cost
 10 euro once.

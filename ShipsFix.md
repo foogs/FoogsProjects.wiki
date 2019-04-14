@@ -6,14 +6,14 @@ My players explode my PM. *we cant interact with grid/they invisible/fly to the 
 * Cut-paste grids.
 ## Details
 Plugin not just cut-paste, they try find free place around grid.
-Working in limited range.
+Working in limited range. Rotors and other connections wont explode.
 ## Cost
 10 euro once.
+## Commands
+Main command: !fixgrid  shipname true/false
+Admin mass fix command:  !mass_fixgrid 1000 true/false
 ## Install 
-no problems here.
-
-## FAQ
-//TODO
+Drop zip to folder.
 
 ## Pics
 

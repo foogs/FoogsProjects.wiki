@@ -14,9 +14,9 @@ There is no main server, all server connected to DB have same rights and if fact
 Grids also transfer through DB, and can be saved.
 ## Limitations
 Sync not instant or reliability, sync is a pretty crazy thing. But it works in 99% cases.
-Sync "delay" is about (UrPingToDB*2)+500ms.If players playing on separate servers modify their factions, they not receive updated info until they reconnect(this this need patch or something).
+Sync "delay" is about (UrPingToDB*2)+100ms.If players playing on separate servers modify their faction, they not receive updated info until they reconnect(this this need patch or something).
 ## Jump process
-Player must build a warp drive(from my mod), then arrive to the Jump Gate(like in mass effect),then get charge and press a button in block interface.If other ppl seated in cockpits/seats they jump too. Players just disconect and insta connect to server ip what u cfg in gate.
+Player must build a warp drive(from my mod), then arrive to the Jump Gate(like in mass effect),then get charge and press a button in block interface.If other ppl seated in cockpits/seats they jump too. Players just disconect and auto connect to server ip what u cfg in gate.and spawn in cockpits (no respawn screen)
 ## Cost
 45 euro once, and 15 euro mouthy for fixing bugs and continue developing.
 ## Install 
@@ -24,11 +24,33 @@ Im help u with it, not easy.
 1. Ideal way wipe all servers and setup will be ideal.
 2. Mid way wipe all servers without main one, then im do some magic, upload all players and factions to DB then u can start other servers and get sync.
 3. Worst way if u cant wipe servers, then u cant use plugin at all.
-## Gate configs
-//TODO
+## Gate config
+IP:0.0.0.0
+PORT:222
+COLOR:Red
+MINROLE:1 
+COPYONLY:True
+DEPARTDISTANCE:500
+WORTHTAXENABLE:False
+WORTHTAXPERCENT:1
+PAYTOJUMPENABLE:True
+JUMPCOST:11
+CREATESAVEZONE:True
+SAVEZONERADIUS:555
+SAVEZONETIME:555
+JUMPOUT_MSG:asd    
+JUMPIN_MSG:asdads   
+CHARGE_DIST:500
+MINARRIVAL_DIST:1
+MAXARRIVAL_DIST:1000
+CHARGE_MULTIPLIER:2
+LOCAL_LIMIT_CHECK:True  
+REMOTE_LIMIT_CHECK:True
+SUBTYPEBLACKLIST:MyLargeAssembler,Rotor,Piston 
+MINTIER:1 
 ## FAQ
 1. Did ServerLink can transfer PCU limits?
-No. Im cant find a correct way to do this.
+Yes! and check it before jump!
 
 ## Pics
 

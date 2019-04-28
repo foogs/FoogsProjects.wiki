@@ -7,6 +7,7 @@ List of my plugins:
 5. [DamageWave](https://github.com/foogs/FoogsProjects/wiki/DamageWave)
 6. [StartStationSpawner](https://github.com/foogs/FoogsProjects/wiki/StartStationSpawner)
 7. [NoFamilySharing](https://github.com/foogs/FoogsProjects/wiki/NoFamilySharing)
+8. [Garage](https://github.com/foogs/FoogsProjects/wiki/Garage)
 
 [AboutMe](https://github.com/foogs/FoogsProjects/wiki/AboutMe)
 

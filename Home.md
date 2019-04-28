@@ -8,6 +8,9 @@ List of my plugins:
 6. [StartStationSpawner](https://github.com/foogs/FoogsProjects/wiki/StartStationSpawner)
 7. [NoFamilySharing](https://github.com/foogs/FoogsProjects/wiki/NoFamilySharing)
 8. [Garage](https://github.com/foogs/FoogsProjects/wiki/Garage)
+9. [Remote rest thing](frozen)
+10. [ShipCoreMod plugin](not ready)
+11. [Connectors Overload] (part of ShipCoreMod )
 
 [AboutMe](https://github.com/foogs/FoogsProjects/wiki/AboutMe)
 

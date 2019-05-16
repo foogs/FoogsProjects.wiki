@@ -32,6 +32,8 @@ PORT:27019                   //target server port
 
 APIPORT:3032                 //target server port for remote api
 
+RESET_SPEED:True             //reset speed when spawn
+
 COLOR:Red                    //gate color
 
 MINROLE:1                    //min role for use, 1 - players,2-scripters,3-moderators...etc

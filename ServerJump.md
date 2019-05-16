@@ -26,11 +26,11 @@ Im help u with it, not easy.
 2. Mid way wipe all servers without main one, then im do some magic, upload all players and factions to DB then u can start other servers and get sync.
 3. Worst way if u cant wipe servers, then u cant use plugin at all.
 ## Gate config
-IP:5.19.233.230              //target server IP
-PORT:27019                   //target server port
-APIPORT:3032                 //target server port for remote api
-COLOR:Red                    //gate color
-MINROLE:1                    //min role for use, 1 - players,2-scripters,3-moderators...etc
+IP:5.19.233.230              //target server IP.
+PORT:27019                   //target server port.
+APIPORT:3032                 //target server port for remote api.
+COLOR:Red                    //gate color.
+MINROLE:1                    //min role for use, 1 - players,2-scripters,3-moderators...etc.
 COPYONLY:True                //u will jump but ship will not be deleted
 DEPARTDISTANCE:500           //distance for init jump
 WORTHTAXENABLE:False         //enable worth tax

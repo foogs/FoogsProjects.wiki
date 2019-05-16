@@ -12,6 +12,7 @@ List of my plugins:
 10. [ShipCoreMod plugin](not ready)
 11. [Connectors Overload] (part of ShipCoreMod )
 
+If u find bug create new issue here.
 [AboutMe](https://github.com/foogs/FoogsProjects/wiki/AboutMe)
 
  

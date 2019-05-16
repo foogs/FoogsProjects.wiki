@@ -26,29 +26,35 @@ Im help u with it, not easy.
 2. Mid way wipe all servers without main one, then im do some magic, upload all players and factions to DB then u can start other servers and get sync.
 3. Worst way if u cant wipe servers, then u cant use plugin at all.
 ## Gate config
-IP:0.0.0.0
-PORT:222
-COLOR:Red
-MINROLE:1 
-COPYONLY:True
-DEPARTDISTANCE:500
-WORTHTAXENABLE:False
-WORTHTAXPERCENT:1
-PAYTOJUMPENABLE:True
-JUMPCOST:11
-CREATESAVEZONE:True
-SAVEZONERADIUS:555
-SAVEZONETIME:555
-JUMPOUT_MSG:asd    
-JUMPIN_MSG:asdads   
-CHARGE_DIST:500
-MINARRIVAL_DIST:1
-MAXARRIVAL_DIST:1000
-CHARGE_MULTIPLIER:2
-LOCAL_LIMIT_CHECK:True  
-REMOTE_LIMIT_CHECK:True
-SUBTYPEBLACKLIST:MyLargeAssembler,Rotor,Piston 
-MINTIER:1 
+IP:5.19.233.230              //target server IP
+PORT:27019                   //target server port
+APIPORT:3032                 //target server port for remote api
+COLOR:Red                    //gate color
+MINROLE:1                    //min role for use, 1 - players,2-scripters,3-moderators...etc
+COPYONLY:True                //u will jump but ship will not be deleted
+DEPARTDISTANCE:500           //distance for init jump
+WORTHTAXENABLE:False         //enable worth tax
+WORTHTAXPERCENT:1            //tax percent 
+PAYTOJUMPENABLE:False        //enable fixed cost for jump
+JUMPCOST:1                   //cost in main currency (frontier)
+DMG_DRIVE_PERSENT:55         //damage applied to drive after jump
+DISCHARGE_DRIVE_PERSENT:55   //discharge drive percent
+CREATESAVEZONE:False         //create savezone when ship arrived
+SAVEZONERADIUS:555           //savezoneradius
+SAVEZONETIME:555             //selfdelete timer
+JUMPOUT_MSG:junpout!         //message when ship jumpout
+JUMPIN_MSG:jumpin!           //message when ship arrived to this server
+CHARGE_DIST:1000             //distance for boost charging drive
+MINARRIVAL_DIST:1            //min
+MAXARRIVAL_DIST:1000         //max random arrive distance from gate
+CHARGE_MULTIPLIER:1          //boost multiplier
+LOCAL_LIMIT_CHECK:True       //check current overlimiting 
+REMOTE_LIMIT_CHECK:True      //check fit for target server
+SUBTYPEBLACKLIST:Rotor,Piston //with this blocks subtype player cant jump
+ITEMS_SUBTYPEBLACKLIST:Ice    //with this items by subtype in any inventory  player cant jump
+MINTIER:1                     //min drive tier
+TURN_OFF_DRIVE:True           //turn off drive after jump
+
 ## FAQ
 1. Did ServerLink can transfer PCU limits?
 Yes! and check it before jump!

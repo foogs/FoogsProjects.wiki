@@ -47,23 +47,41 @@ WORTHTAXPERCENT:1            //tax percent
 PAYTOJUMPENABLE:False        //enable fixed cost for jump
 
 JUMPCOST:1                   //cost in main currency (frontier)
+
 DMG_DRIVE_PERSENT:55         //damage applied to drive after jump
+
 DISCHARGE_DRIVE_PERSENT:55   //discharge drive percent
+
 CREATESAVEZONE:False         //create savezone when ship arrived
+
 SAVEZONERADIUS:555           //savezoneradius
+
 SAVEZONETIME:555             //selfdelete timer
+
 JUMPOUT_MSG:junpout!         //message when ship jumpout
+
 JUMPIN_MSG:jumpin!           //message when ship arrived to this server
+
 CHARGE_DIST:1000             //distance for boost charging drive
+
 MINARRIVAL_DIST:1            //min
+
 MAXARRIVAL_DIST:1000         //max random arrive distance from gate
+
 CHARGE_MULTIPLIER:1          //boost multiplier
+
 LOCAL_LIMIT_CHECK:True       //check current overlimiting 
+
 REMOTE_LIMIT_CHECK:True      //check fit for target server
+
 SUBTYPEBLACKLIST:Rotor,Piston //with this blocks subtype player cant jump
+
 ITEMS_SUBTYPEBLACKLIST:Ice    //with this items by subtype in any inventory  player cant jump
+
 MINTIER:1                     //min drive tier
+
 TURN_OFF_DRIVE:True           //turn off drive after jump
+
 
 ## FAQ
 1. Did ServerLink can transfer PCU limits?

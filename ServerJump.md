@@ -7,7 +7,7 @@ After 4 years im end school, learning C# and code some prototype, and wait half-
 ## Plugin last release date: 10.03.19
 ## Features
 * Transfer combined grids to other servers. 
-* Sync factions(all data)without peace and join requests //todo
+* Sync factions(all data), (without peace and join requests - todo)
 * Sync players(player id's and data)
 ## Details
 This system works thought MySql DB(local or remote)

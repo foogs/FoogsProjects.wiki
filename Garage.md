@@ -30,6 +30,7 @@
 * !savegrid "grid_name"        -> save grid to garage.
 
 ### Details
+all commands have configurable cooldows
 when load/save plugin check available limits
 for save player must be builder/owner 80% of blocks.
 when load build-by/ownership will be transferred to player.

@@ -16,3 +16,31 @@
 Не использовать команду на планетах, в астероидах и прочих местах где можно поймать  ускорение от гравитации, с высочайшей вероятностью при спавне грид разобьется.
 Обнуление задержки на выполнение команды рестартом сервера, введена для ограничения запросов от игроков и нагрузки на сервер.
 Гараж привязан к стим аккаунту игрока.
+## Torch plugin for in-game garage.
+### Plugin release date: 01.09.19
+
+### Features
+* Save player ships to the folder on server. 
+* Load player ships to the folder on server. (spawn around player, dont support gravity spawn) 
+* Show aviable ships list.
+
+### Commands
+* !garage                     -> show grid list.
+* !loadgrid "number in list" -> load grid from list.
+* !savegrid "grid_name"        -> save grid to garage.
+
+### Details
+when load/save plugin check available limits
+for save player must be builder/owner 80% of blocks.
+when load build-by/ownership will be transferred to player.
+* This plugin can be used for transfer ships between servers! if u use shared folder!
+* if player not joined X days grids will auto move to garage!
+### Cost
+35 euro.
+
+### Install 
+u need create folder, and set path in plugin cfg
+
+###My other plugins: [тык](https://github.com/foogs/FoogsProjects/wiki/Home)
+### Pics
+![imgherelol](http://g "Main pic")

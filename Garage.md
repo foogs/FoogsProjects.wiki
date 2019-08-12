@@ -30,12 +30,12 @@
 * !savegrid "grid_name"        -> save grid to garage.
 
 ### Details
-all commands have configurable cooldows
-when load/save plugin check available limits
-for save player must be builder/owner 80% of blocks.
-when load build-by/ownership will be transferred to player.
+* All commands have configurable cooldowns.
+* When load/save plugin check available limits.
+* For save player must be builder/owner 80% of blocks.
+* When load build-by/ownership will be transferred to player.
 * This plugin can be used for transfer ships between servers! if u use shared folder!
-* if player not joined X days grids will auto move to garage!
+* If player not joined X days grids will auto move to garage!
 ### Cost
 35 euro.
 

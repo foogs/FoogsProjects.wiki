@@ -4,7 +4,7 @@ Im dreamed about this thing from SE alpha. Im played on transtend servers a litt
 After 4 years im end school, learning C# and code some prototype, and wait half-year because im cant spawn ship without lag.. And then rexxar release his ServerLink mod. And im continue coding.And have a success %)
 ## Plugin created date: 20.12.17
 ## Plugin first release date: 20.12.18
-## Plugin last release date: 10.03.19
+## Plugin last release date: 11.09.19 1.2.0-beta
 ## Features
 * Transfer combined grids to other servers. 
 * Sync factions(all data), (without peace and join requests - todo)
@@ -25,6 +25,22 @@ Im help u with it, thats not easy.
 1. Ideal way wipe all servers and setup will be ideal.
 2. Mid way wipe all servers without main one, then im do some magic, upload all players and factions to DB then u can start other servers and get sync.
 3. Worst way if u cant wipe servers, then u cant use plugin at all.
+
+How to install by hand:
+1)u need MySQL server, import my db file.
+2) fill plugin config.
+3) All server must have >> NO ENTITIES << players and factions 
+(or use debug buttons for load players, then factions to DB (unsafe))
+4) start first server, create faction, see in DB u should have 1 player and 1 faction. 
+5) start second/3/4/5 after start server must create faction without issues. Join and check it.
+6) save all server and restart.
+//gate configuration
+7) Create *Gate* grid, wit my beacon fill custom data config.Save and restart.
+8) for all servers, if u want many link create many gate(different colors).
+9) Save and restart, u should see at start *active gates count: 1/2/3/4/5*. Min distance for gates SyncDistance*2 !!!
+10)  Save and restart all, delete faction. In db u should see deleted = 0, on other servers faction should dissapear.
+11) done.
+
 ## Gate config
 IP:5.19.233.230              //target server IP
 

@@ -20,6 +20,14 @@ Sync "delay" is about (UrPingToDB*2)+100ms.
 Player must build a warp drive(from my mod), then arrive to the Jump Gate(like in mass effect),then get charge and press a button in block interface. If other ppl seated in cockpits/seats they jump too. Players just disconnect and auto connect to server ip what u setup in gate cfg. After load they spawn in cockpits (no seen respawn screen).
 ## Cost
 50 euro once, and 15 euro monthly for fixing bugs and continuing development.
+
+## License 
+My code is my code, not resell it or share.
+This plugin provided "as is".
+They can break ur server/corrupt save.
+Current version can have bugs.
+Im not live in PC, then cant fix faster as wind if keen change something.
+
 ## Install 
 Im help u with it, thats not easy.
 1. Ideal way wipe all servers and setup will be ideal.

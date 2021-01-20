@@ -36,8 +36,6 @@
 * When load build-by/ownership will be transferred to player.
 * This plugin can be used for transfer ships between servers! if u use shared folder!
 * If player not joined X days grids will auto move to garage!
-### Cost
-40 euro once.
 
 ### Install 
 u need create folder, and set path in plugin cfg

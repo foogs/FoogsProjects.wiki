@@ -4,7 +4,7 @@
 Im played Minecraft before SE. At some day i seen at vote site they have api!
 
 ### Features
-* [FREE]Get reward to players when they voting for server. 
+* Get reward to players when they voting for server. 
 * Give reward for playtime, players just be in server and get rewards.
 * Give rewards for destroy NPC blocks.
 * Direct money add to player’s wallets from gui.

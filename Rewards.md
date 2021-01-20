@@ -18,7 +18,7 @@ For other uses some reflection.
 Can use a Frontier Economy
 
 ### Cost
-Basic version is free, npc rewards and play time 25euro.
+Basic version is free, other pm me
 
 ### Install 
 Register at https://space-engineers.com/ and get APIKEY.

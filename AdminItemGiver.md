@@ -11,8 +11,6 @@ Cant give item to the player without body.
 ## Commands
 * !addinv "ComponentX" "Amount" "PlayersName or SteamID64"
 ComponentX what it is, Subtype without(myobjeccbuilder) or displayname
-## Cost
-10 euro once.
 ## Install 
 no problems here.
 

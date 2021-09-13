@@ -11,6 +11,7 @@ List of my plugins:
 9. [Remote rest thing](frozen)
 10. [ShipCoreMod plugin](not ready)
 11. [Connectors Overload] (part of ShipCoreMod )
+12.
 Now i code in this repo: https://gitlab.com/Slimeradio/dop
 
 If u find bug create new issue here.

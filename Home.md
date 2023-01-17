@@ -11,7 +11,7 @@ List of my plugins:
 9. ~~[Remote rest thing]~~
 10. ~~[ShipCoreMod plugin]~~
 11. ~~[Connectors Overload] (part of ShipCoreMod )~~
-12.i code in this repo sometimes: https://gitlab.com/Slimeradio/dop
+12.i code in this repo: https://gitlab.com/Slimeradio/dop
 
 If u find bug create new issue here or send pm in discord.
 

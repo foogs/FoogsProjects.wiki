@@ -15,6 +15,5 @@ List of my plugins:
 
 If u find bug create new issue here or send pm in discord.
 
-[AboutMe](https://github.com/foogs/FoogsProjects/wiki/AboutMe)
 
  

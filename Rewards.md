@@ -22,7 +22,3 @@ Register at https://space-engineers.com/ and get APIKEY.
 After first start, u need config your plugin and restart server.
 
 ###My other plugins: [тык](https://github.com/foogs/FoogsProjects/wiki/Home)
-### Pics
-![imgherelol](http://gnr-se.corvusnet.ru/img/reward_picc1.png "Main pic")
-![imgherelol](http://gnr-se.corvusnet.ru/img/reward_picc2.png "Settings pic")
-![imgherelol](http://gnr-se.corvusnet.ru/img/reward_picc3.png "Translation Dictionary")

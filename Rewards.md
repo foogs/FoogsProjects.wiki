@@ -17,9 +17,6 @@ Plugin use https://space-engineers.com/ for voting.
 For other uses some reflection.
 Can use a Frontier Economy
 
-### Cost
-Basic version is free, other pm me
-
 ### Install 
 Register at https://space-engineers.com/ and get APIKEY.
 After first start, u need config your plugin and restart server.

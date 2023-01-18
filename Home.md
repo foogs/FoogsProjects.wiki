@@ -12,8 +12,8 @@ List of my plugins:
 10. ~~[ShipCoreMod plugin]~~ slimeradio's version in better by design
 11. ~~[Connectors Overload] (part of ShipCoreMod ) cool mod~~
 
-Now i code in this repo: https://gitlab.com/Slimeradio/dop
-Experiments with physic in Freezer plugin.
+Now i code sometimes in this repo: https://gitlab.com/Slimeradio/dop
+Experiments with physic in Freezer/Vstorage plugins or hotfix our modpack.
 
 If u find bug create new issue here or send pm in discord Foogs(▰˘◡˘▰)#0953.
 

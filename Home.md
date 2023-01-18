@@ -5,9 +5,9 @@ List of my plugins:
 3. ~~[ShipsFix](https://github.com/foogs/FoogsProjects/wiki/ShipsFix) outdated~~ 
 4. ~~[AdminItemGiver](https://github.com/foogs/FoogsProjects/wiki/AdminItemGiver)~~
 5. ~~[DamageWave](https://github.com/foogs/FoogsProjects/wiki/DamageWave) first one, here for history~~
-6. ~~[StartStationSpawner](https://github.com/foogs/FoogsProjects/wiki/StartStationSpawner) simple for admins ~~
-7. ~~[NoFamilySharing](https://github.com/foogs/FoogsProjects/wiki/NoFamilySharing) already ingame ~~
-8. (replaced with public bad Qhangar)~~[Garage](https://github.com/foogs/FoogsProjects/wiki/Garage) ~~
+6. ~~[StartStationSpawner](https://github.com/foogs/FoogsProjects/wiki/StartStationSpawner) simple for admins~~
+7. ~~[NoFamilySharing](https://github.com/foogs/FoogsProjects/wiki/NoFamilySharing) already ingame~~
+8. (replaced with public bad Qhangar)~~[Garage](https://github.com/foogs/FoogsProjects/wiki/Garage)~~
 9. ~~[Remote rest thing] just test REST things~~
 10. ~~[ShipCoreMod plugin]~~ slimeradio's version in better by design
 11. ~~[Connectors Overload] (part of ShipCoreMod ) cool mod ~~

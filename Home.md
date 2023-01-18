@@ -10,7 +10,8 @@ List of my plugins:
 8. (replaced with public bad Qhangar)~~[Garage](https://github.com/foogs/FoogsProjects/wiki/Garage)~~
 9. ~~[Remote rest thing] just test REST things~~
 10. ~~[ShipCoreMod plugin]~~ slimeradio's version in better by design
-11. ~~[Connectors Overload] (part of ShipCoreMod ) cool mod ~~
+11. ~~[Connectors Overload] (part of ShipCoreMod ) cool mod~~
+
 Now i code in this repo: https://gitlab.com/Slimeradio/dop
 Experiments with physic in Freezer plugin.
 
